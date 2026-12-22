@@ -12,7 +12,7 @@ function media() {
       const video = /\.(mp4|webm)$/i.test(src), el = document.createElement(video ? 'video' : 'img');
       el.src = src;
       if (video) Object.assign(el, { muted: true, loop: true, playsInline: true, controls: true, preload: 'metadata' });
-      else el.alt = '';
+      else { el.alt = T['alt-' + id] || ''; el.loading = 'lazy'; }
       f.append(el);
     } else {
       const p = document.createElement('div'), s = document.createElement('span');
@@ -94,15 +94,16 @@ function hotdog(g, w, h) {
   g.stroke();
 }
 function cup(g, w, h) {
-  fit(g, w, h, 300, 420); g.lineCap = 'round';
-  g.strokeStyle = C.cobalt; g.lineWidth = 22; g.beginPath(); g.moveTo(166, 120); g.lineTo(200, 14); g.stroke();
-  g.beginPath(); g.moveTo(48, 104); g.lineTo(252, 104); g.lineTo(222, 408); g.lineTo(78, 408); g.closePath();
-  g.fillStyle = C.tea; g.fill();
-  g.save(); g.clip(); g.fillStyle = C.milk; g.beginPath(); g.moveTo(0, 90); g.lineTo(300, 90); g.lineTo(300, 160);
-  g.bezierCurveTo(230, 210, 200, 130, 150, 180); g.bezierCurveTo(110, 220, 80, 150, 0, 190); g.fill(); g.restore();
-  g.fillStyle = C.ox;
-  for (const [x, y] of [[98, 388], [130, 390], [162, 388], [194, 390], [92, 358], [122, 360], [152, 358], [184, 360], [210, 362], [106, 330], [140, 330], [172, 331], [202, 332], [124, 302], [186, 303], [156, 296]]) { g.beginPath(); g.arc(x, y, 12.5, 0, 7); g.fill(); }
-  g.fillStyle = C.guava; g.beginPath(); g.roundRect(34, 84, 232, 28, 14); g.fill();
+  fit(g, w, h, 300, 440);
+  const disc = (x, y, r, c) => { g.fillStyle = c; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); };
+  for (const x of [74, 226]) { disc(x, 42, 30, C.cobalt); disc(x, 42, 15, C.guava); }
+  g.fillStyle = C.cobalt; g.beginPath(); g.ellipse(150, 126, 116, 92, 0, Math.PI, 0); g.fill();
+  g.fillStyle = C.milk; g.beginPath(); g.ellipse(112, 84, 34, 13, -.55, 0, 7); g.fill();
+  g.beginPath(); g.moveTo(40, 138); g.lineTo(260, 138); g.lineTo(234, 400); g.quadraticCurveTo(230, 434, 196, 434); g.lineTo(104, 434); g.quadraticCurveTo(70, 434, 66, 400); g.closePath();
+  g.fillStyle = C.milk; g.fill();
+  g.save(); g.clip(); g.fillStyle = '#9a6cc9'; g.beginPath(); g.moveTo(0, 262); g.bezierCurveTo(90, 226, 200, 300, 300, 250); g.lineTo(300, 440); g.lineTo(0, 440); g.fill(); g.restore();
+  for (const [x, y] of [[92, 354], [130, 360], [168, 354], [206, 360], [94, 388], [132, 393], [170, 388], [206, 393], [114, 420], [151, 422], [188, 420]]) disc(x, y, 13.5, C.ox);
+  g.fillStyle = C.guava; g.beginPath(); g.roundRect(20, 122, 260, 26, 13); g.fill();
 }
 const stage = s => box($(`section[data-scene=${s}] .stage`));
 const scenes = {
