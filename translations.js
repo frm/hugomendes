@@ -30,14 +30,10 @@ window.TRANSLATIONS = {
     hello: "HELLO",
     endTitle: "Have something people should see?",
     endText: "Hugo is looking for a team to do this with. He speaks Portuguese, English, Spanish and some French.",
-    phReel: "Reel", phCampaign: "Campaign", phPhoto: "Photo", phNote: "placeholder",
+    phReel: "Reel", phCampaign: "Campaign", phPhoto: "Photo", phNote: "placeholder", flavour: "Show the next ChaLaLa flavour",
     "alt-tea-1": "Hugo with open arms behind the pastel ChaLaLa counter at Braga Parque",
     "alt-tea-2": "Hugo and a colleague sharing a ChaLaLa drink",
-    "alt-tea-3": "A pink ChaLaLa drink held up to the camera",
-    "alt-tea-4": "Purple bubble tea in a cup with a bear-ear lid",
-    "alt-tea-5": "Green bubble tea in a cup with a bear-ear lid",
-    "alt-tea-6": "Chocolate drink beside a pack of Chips Ahoy",
-    "alt-tea-7": "Chocolate drink beside a pack of Oreo"
+    "alt-tea-3": "A pink ChaLaLa drink held up to the camera"
   },
   pt: {
     navWork: "Trabalho", navBrands: "Marcas", navContact: "Contacto", langLabel: "Idioma",
@@ -69,13 +65,9 @@ window.TRANSLATIONS = {
     hello: "OLÁ",
     endTitle: "Tens algo que as pessoas deviam ver?",
     endText: "O Hugo procura uma equipa para o fazer em conjunto. Fala português, inglês, espanhol e um pouco de francês.",
-    phReel: "Reel", phCampaign: "Campanha", phPhoto: "Fotografia", phNote: "provisório",
+    phReel: "Reel", phCampaign: "Campanha", phPhoto: "Fotografia", phNote: "provisório", flavour: "Ver o próximo sabor ChaLaLa",
     "alt-tea-1": "O Hugo de braços abertos atrás do balcão em tons pastel da ChaLaLa, no Braga Parque",
     "alt-tea-2": "O Hugo e uma colega a partilhar uma bebida ChaLaLa",
-    "alt-tea-3": "Uma bebida ChaLaLa cor-de-rosa mostrada à câmara",
-    "alt-tea-4": "Bubble tea roxo num copo com tampa de orelhas de urso",
-    "alt-tea-5": "Bubble tea verde num copo com tampa de orelhas de urso",
-    "alt-tea-6": "Bebida de chocolate ao lado de um pacote de Chips Ahoy",
-    "alt-tea-7": "Bebida de chocolate ao lado de um pacote de Oreo"
+    "alt-tea-3": "Uma bebida ChaLaLa cor-de-rosa mostrada à câmara"
   }
 };

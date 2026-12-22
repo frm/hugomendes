@@ -6,9 +6,5 @@ window.MEDIA = {
   "rock-1": null, "rock-2": null,
   "tea-1": "media/tea-1.webp",
   "tea-2": "media/tea-2.webp",
-  "tea-3": "media/tea-3.webp",
-  "tea-4": "media/tea-4.webp",
-  "tea-5": "media/tea-5.webp",
-  "tea-6": "media/tea-6.webp",
-  "tea-7": "media/tea-7.webp"
+  "tea-3": "media/tea-3.webp"
 };
