@@ -20,7 +20,7 @@ window.TRANSLATIONS = {
     rockText: "A fast-food business in São Paulo, selling hot dogs and drinks. It was Hugo's first venture off the screen, and it taught him how to run the next one.",
     rockFact: "4.9 on Google, from more than 100 reviews",
     teaTitle: "Chálálá: a bubble tea shop with a following",
-    teaText: "Founded in 2025 at Braga Parque, one of Portugal's largest shopping centres. Hugo ran all of it: the brand and the content, but also stock, suppliers, operations and partnerships.",
+    teaText: "Co-founded in 2025 at Braga Parque, one of Portugal's largest shopping centres. Hugo ran all of it: the brand and the content, but also stock, suppliers, operations and partnerships.",
     t1: "Several thousand drinks sold a month", t2: "Broke even within the first year",
     t3: "5 stars on Google, kept from launch", t4: "20M+ organic views and 11.6K followers, with no paid advertising",
     roadTitle: "Learned in five countries",
@@ -30,10 +30,12 @@ window.TRANSLATIONS = {
     hello: "HELLO",
     endTitle: "Have something people should see?",
     endText: "Hugo is looking for a team to do this with. He speaks Portuguese, English, Spanish and some French.",
-    phReel: "Reel", phCampaign: "Campaign", phPhoto: "Photo", phNote: "placeholder", flavour: "Show the next ChaLaLa flavour",
-    "alt-tea-1": "Hugo with open arms behind the pastel ChaLaLa counter at Braga Parque",
-    "alt-tea-2": "Hugo and a colleague sharing a ChaLaLa drink",
-    "alt-tea-3": "A pink ChaLaLa drink held up to the camera"
+    phReel: "Reel", phCampaign: "Campaign", phPhoto: "Photo", phNote: "placeholder",
+    nuTitle: "Nubank, World Cup 2022", nuText: "A reel for Acredita & Vai, the contest that sent Nubank customers to the World Cup in Qatar. Lari and Hugo were among the seven creators behind it, and their videos were some of its best performers.", nuVideo: "Nubank reel by Lari and Hugo",
+    "alt-tea-1": "Hugo grinning behind the ChaLaLa counter with two drinks",
+    "alt-tea-2": "An orange and green ChaLaLa drink held up in front of the Braga Parque sign",
+    "alt-tea-3": "The ChaLaLa counter with its sign lit up",
+    "alt-tea-4": "Two ChaLaLa drinks hanging from carry straps"
   },
   pt: {
     navWork: "Trabalho", navBrands: "Marcas", navContact: "Contacto", langLabel: "Idioma",
@@ -55,7 +57,7 @@ window.TRANSLATIONS = {
     rockText: "Um negócio de fast food em São Paulo, com cachorros-quentes e bebidas. Foi a primeira aventura do Hugo fora do ecrã e ensinou-lhe a gerir a seguinte.",
     rockFact: "4,9 no Google, com mais de 100 avaliações",
     teaTitle: "Chálálá: uma loja de bubble tea com seguidores",
-    teaText: "Fundada em 2025 no Braga Parque, um dos maiores centros comerciais de Portugal. O Hugo tratou de tudo: da marca e dos conteúdos, mas também do stock, dos fornecedores, das operações e das parcerias.",
+    teaText: "Cofundada pelo Hugo em 2025 no Braga Parque, um dos maiores centros comerciais de Portugal. Foi ele que tratou de tudo: da marca e dos conteúdos, mas também do stock, dos fornecedores, das operações e das parcerias.",
     t1: "Vários milhares de bebidas vendidas por mês", t2: "Break-even ainda no primeiro ano",
     t3: "5 estrelas no Google, desde a abertura", t4: "Mais de 20 M de visualizações orgânicas e 11,6 mil seguidores, sem publicidade paga",
     roadTitle: "Aprendido em cinco países",
@@ -65,9 +67,11 @@ window.TRANSLATIONS = {
     hello: "OLÁ",
     endTitle: "Tens algo que as pessoas deviam ver?",
     endText: "O Hugo procura uma equipa para o fazer em conjunto. Fala português, inglês, espanhol e um pouco de francês.",
-    phReel: "Reel", phCampaign: "Campanha", phPhoto: "Fotografia", phNote: "provisório", flavour: "Ver o próximo sabor ChaLaLa",
-    "alt-tea-1": "O Hugo de braços abertos atrás do balcão em tons pastel da ChaLaLa, no Braga Parque",
-    "alt-tea-2": "O Hugo e uma colega a partilhar uma bebida ChaLaLa",
-    "alt-tea-3": "Uma bebida ChaLaLa cor-de-rosa mostrada à câmara"
+    phReel: "Reel", phCampaign: "Campanha", phPhoto: "Fotografia", phNote: "provisório",
+    nuTitle: "Nubank, Mundial 2022", nuText: "Um reel para o Acredita & Vai, o concurso que levou clientes do Nubank ao Mundial do Catar. A Lari e o Hugo estiveram entre os sete criadores da campanha, com alguns dos vídeos de melhor desempenho.", nuVideo: "Reel da Lari e do Hugo para o Nubank",
+    "alt-tea-1": "O Hugo a sorrir atrás do balcão da ChaLaLa, com duas bebidas",
+    "alt-tea-2": "Uma bebida ChaLaLa laranja e verde em frente ao letreiro do Braga Parque",
+    "alt-tea-3": "O balcão da ChaLaLa com o letreiro aceso",
+    "alt-tea-4": "Duas bebidas ChaLaLa penduradas pelas alças"
   }
 };
