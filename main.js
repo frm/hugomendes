@@ -17,7 +17,7 @@ function media() {
     } else {
       const p = document.createElement('div'), s = document.createElement('span');
       p.className = 'ph ' + f.className;
-      s.textContent = `${kind === 'reel' ? T.phReel : kind === 'campaign' ? T.phCampaign : T.phPhoto} ${n}, ${T.phNote}`;
+      s.textContent = `${kind === 'reel' ? T.phReel : T.phPhoto} ${n}, ${T.phNote}`;
       p.append(s); f.append(p);
     }
     if (kind === 'reel') {
@@ -195,6 +195,7 @@ setLang(start === 'pt' ? 'pt' : 'en');
 for (const b of $$('[data-lang]')) b.addEventListener('click', () => setLang(b.dataset.lang, true));
 $$('.names li').forEach((l, i) => { l.addEventListener('pointerenter', () => { hover = i; if (scene === 'brands') aim(); }); });
 $('.names').addEventListener('pointerleave', () => { hover = -1; look(); });
+for (const v of $$('video')) v.addEventListener('play', () => { for (const o of $$('video')) if (o !== v) o.pause(); });
 const strip = $('.strip'), go = n => strip.scrollBy({ left: n * ($('figure', strip).offsetWidth + 20), behavior: still.matches ? 'auto' : 'smooth' });
 for (const b of $$('[data-go]')) b.addEventListener('click', () => go(+b.dataset.go));
 strip.addEventListener('keydown', e => { const n = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (n) { e.preventDefault(); go(n); } });

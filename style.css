@@ -58,11 +58,12 @@ section{padding:clamp(90px,14vh,170px) var(--pad);min-height:100svh}
 .names{display:flex;flex-wrap:wrap;gap:.16em .5em;margin:9vh 0;font-size:clamp(32px,6vw,96px);line-height:1.08}
 .names li{padding:0 .12em;transition:color .25s;cursor:default}
 .names li.on{color:var(--ox)}
-.film{display:grid;grid-template-columns:3fr 2fr;gap:24px;align-items:end}
-.film video{display:block;width:100%;height:auto;aspect-ratio:480/848;border-radius:4px;background:#000}
 h3{margin:0 0 12px;font:800 clamp(24px,2.2vw,36px)/1.05 Anybody,sans-serif}
-.film p{font-size:17px}
-.trio{display:grid;grid-template-columns:6fr 3fr 3fr;gap:clamp(14px,1.6vw,26px);align-items:end}
+.films{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.4vw,24px)}
+.films article:nth-child(even){margin-top:64px}
+.films video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:4px;background:#000}
+.films h3{margin:18px 0 8px;font-size:clamp(20px,1.7vw,28px)}
+.films p{font-size:17px;line-height:1.4}
 
 .case{display:grid;grid-template-columns:1fr 1fr;gap:5vh 6vw;align-items:center}
 .case .stage{min-height:min(74svh,54vw)}
@@ -109,11 +110,11 @@ figure img,figure video{display:block;width:100%;aspect-ratio:var(--r,9/16);obje
   .blobs li .blob{width:100%}
   .stats{grid-template-columns:minmax(0,1fr)}
   .stats .num{font-size:72px}
-  .trio,.shop{grid-template-columns:1fr 1fr}
-  .trio>:first-child{grid-column:1/-1}
+  .shop{grid-template-columns:1fr 1fr}
+  .films{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--pad)*-1);padding:0 var(--pad);scroll-padding:var(--pad);scrollbar-width:none}
+  .films article{flex:0 0 68vw;scroll-snap-align:start}
+  .films article:nth-child(even){margin-top:0}
   .pics{grid-template-columns:1fr 1fr}
   .pics figure{height:52vw}
   .pics>:first-child{grid-column:1/-1;height:105vw}
 }
-@media(max-width:460px){.film{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
