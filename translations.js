@@ -5,7 +5,7 @@ window.TRANSLATIONS = {
     h1: "Hugo Mendes grows audiences. 10.5 million followers so far.",
     heroNote: "Each dot is 5,000 of them. Push them around.",
     crowdTitle: "Two years, four platforms, no paid reach",
-    crowdText: "Hugo makes the content, posts it, then studies what made people stay. He did that for two years, and 10.5 million followers came without a cent spent on ads.",
+    crowdText: "Hugo makes the content, posts it, then studies what makes people stay. He did that for two years, and 10.5 million followers came without a cent spent on ads.",
     tiktok: "TikTok", instagram: "Instagram", youtube: "YouTube", facebook: "Facebook",
     nTiktok: "5.9M", nInstagram: "2.2M", nYoutube: "1.6M", nFacebook: "0.8M",
     reelTitle: "Short, funny, hard to scroll past",
@@ -17,7 +17,7 @@ window.TRANSLATIONS = {
     brandTitle: "Brands that wanted in on the joke",
     brandText: "Hugo developed and led campaigns for global and local names. These are some of them.",
     rockTitle: "Hot Rock: hot dogs, high heat, sold in six months",
-    rockText: "Before the bubble tea came the hot dogs. Hot Rock was a loud little burger and hot dog spot in Vila Mariana, São Paulo, and Hugo's first business you could walk into. He opened it, grew it, sold it, and took everything it taught him to Braga.",
+    rockText: "Before the bubble tea came the hot dogs. Hot Rock was a loud little burger and hot dog spot in Vila Mariana, São Paulo, and Hugo's first business you could walk into. He opened it, grew it, sold it, and took everything it taught him to Chálálá.",
     rockFact: "4.9 stars on Google",
     teaTitle: "Chálálá: bubble tea with attitude",
     teaText: "Hugo likes marketing best when the business is his own. So he co-founded one: a pastel counter in the middle of Braga Parque, a name you can hum, and cups people photograph before they drink. He built the brand, then got behind the counter and served the drinks himself.",
@@ -32,14 +32,14 @@ window.TRANSLATIONS = {
     "alt-tea-2": "An orange and green ChaLaLa drink held up in front of the Braga Parque sign",
     "alt-tea-3": "The ChaLaLa counter with its sign lit up",
     "alt-tea-4": "Two ChaLaLa drinks hanging from carry straps",
-    "alt-rock-1": "The red and yellow Hot Rock shopfront in São Paulo", "alt-rock-2": "A loaded Hot Rock burger", "alt-rock-3": "A Hot Rock hot dog covered in sauces"
+    "alt-rock-1": "A Hot Rock burger with fries in cheese sauce and a cola", "alt-rock-2": "A loaded Hot Rock burger", "alt-rock-3": "A Hot Rock hot dog covered in sauces"
   },
   pt: {
     navWork: "Trabalho", navBrands: "Marcas", navContact: "Contacto", langLabel: "Idioma",
     h1: "O Hugo Mendes faz crescer audiências. Já vai em 10,5 milhões de seguidores.",
     heroNote: "Cada ponto são 5.000 deles. Experimenta empurrá-los.",
     crowdTitle: "Dois anos, quatro plataformas, zero alcance pago",
-    crowdText: "O Hugo cria o conteúdo, publica-o e depois estuda o que fez as pessoas ficar. Fez isso durante dois anos, e 10,5 milhões de seguidores chegaram sem um cêntimo gasto em anúncios.",
+    crowdText: "O Hugo cria o conteúdo, publica-o e depois estuda o que faz as pessoas ficar. Fez isso durante dois anos, e 10,5 milhões de seguidores chegaram sem um cêntimo gasto em anúncios.",
     tiktok: "TikTok", instagram: "Instagram", youtube: "YouTube", facebook: "Facebook",
     nTiktok: "5,9 M", nInstagram: "2,2 M", nYoutube: "1,6 M", nFacebook: "0,8 M",
     reelTitle: "Curto, com graça e difícil de ignorar",
@@ -51,7 +51,7 @@ window.TRANSLATIONS = {
     brandTitle: "Marcas que quiseram entrar na piada",
     brandText: "O Hugo desenvolveu e liderou campanhas para marcas globais e locais. Estas são algumas delas.",
     rockTitle: "Hot Rock: cachorros, chapa quente e vendido em seis meses",
-    rockText: "Antes do bubble tea vieram os cachorros-quentes. O Hot Rock era um cantinho barulhento de hambúrgueres e cachorros na Vila Mariana, em São Paulo, e o primeiro negócio do Hugo com porta para a rua. Abriu-o, fê-lo crescer, vendeu-o e trouxe para Braga tudo o que aprendeu.",
+    rockText: "Antes do bubble tea vieram os cachorros-quentes. O Hot Rock era um cantinho barulhento de hambúrgueres e cachorros na Vila Mariana, em São Paulo, e o primeiro negócio do Hugo com porta para a rua. Abriu-o, fê-lo crescer, vendeu-o e levou para a Chálálá tudo o que aprendeu.",
     rockFact: "4,9 estrelas no Google",
     teaTitle: "Chálálá: bubble tea com atitude",
     teaText: "O Hugo gosta mais de marketing quando o negócio é dele. Por isso cofundou um: um balcão em tons pastel no meio do Braga Parque, um nome que se trauteia e copos que as pessoas fotografam antes de beber. Criou a marca, depois foi ele próprio servir ao balcão.",
@@ -66,6 +66,6 @@ window.TRANSLATIONS = {
     "alt-tea-2": "Uma bebida ChaLaLa laranja e verde em frente ao letreiro do Braga Parque",
     "alt-tea-3": "O balcão da ChaLaLa com o letreiro aceso",
     "alt-tea-4": "Duas bebidas ChaLaLa penduradas pelas alças",
-    "alt-rock-1": "A fachada vermelha e amarela do Hot Rock, em São Paulo", "alt-rock-2": "Um hambúrguer bem recheado do Hot Rock", "alt-rock-3": "Um cachorro-quente do Hot Rock coberto de molhos"
+    "alt-rock-1": "Um hambúrguer do Hot Rock com batatas fritas, molho de queijo e uma cola", "alt-rock-2": "Um hambúrguer bem recheado do Hot Rock", "alt-rock-3": "Um cachorro-quente do Hot Rock coberto de molhos"
   }
 };
