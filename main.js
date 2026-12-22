@@ -20,6 +20,11 @@ function media() {
       s.textContent = `${kind === 'reel' ? T.phReel : kind === 'campaign' ? T.phCampaign : T.phPhoto} ${n}, ${T.phNote}`;
       p.append(s); f.append(p);
     }
+    if (kind === 'reel') {
+      const cap = document.createElement('figcaption'), n = document.createElement('b');
+      n.textContent = window.VIEWS[id] || '00M';
+      cap.append(n, ' ' + T.views); f.append(cap);
+    }
   }
 }
 function setLang(l, save) {
@@ -109,7 +114,7 @@ const stage = s => box($(`section[data-scene=${s}] .stage`));
 const scenes = {
   hero: () => word(stage('hero'), 'HUGO', C.ox),
   crowd: () => blobs('#crowd', C.guava),
-  reels: () => { const b = box($('.strip')); live = { b, amp: b.h * .3 }; return dots.map((_, i) => ({ x: i / N * (W + 80) - 40, y: b.y + b.h / 2, r: 4, c: [C.red, C.guava, C.cobalt][i % 3] })); },
+  reels: () => { const b = box($('.strip')); live = { b, amp: b.h * .17 }; return dots.map((_, i) => ({ x: i / N * (W + 80) - 40, y: b.y + b.h / 2, r: 4, c: [C.red, C.guava, C.cobalt][i % 3] })); },
   brands: () => {
     const e = $$('.names li')[hover >= 0 ? hover : brand], b = box(e);
     $$('.names li').forEach(l => l.classList.toggle('on', l === e));
@@ -117,7 +122,6 @@ const scenes = {
   },
   rock: () => sample(stage('rock'), hotdog),
   tea: () => sample(stage('tea'), cup),
-  road: () => blobs('#road', C.mustard),
   contact: () => word(stage('contact'), T.hello, C.ox)
 };
 function aim(first) {
@@ -138,7 +142,7 @@ function step(t) {
       d.u += 1.1 + d.k * 18;
       if (d.u > W + 40) { d.u -= W + 80; d.x = d.u; }
       d.tx = d.u;
-      d.ty = live.b.y + live.b.h / 2 + Math.sin(d.u * .0052 + t * .0007) * live.amp + Math.sin(d.s + d.u * .004) * 46;
+      d.ty = live.b.y + live.b.h * .4 + Math.sin(d.u * .0052 + t * .0007) * live.amp + Math.sin(d.s + d.u * .004) * 46;
     }
     if (d.wait > 0) d.wait--;
     else {
