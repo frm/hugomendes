@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hugo Mendes portfolio</title>
+<meta name="claude:search" content="Portfolio website for Hugo Mendes, a content creator and growth marketer. A crowd of 2,100 dots, each worth 5,000 followers, rearranges into new pictures as you scroll through his social media growth, brand campaigns, two food businesses and studies. Bold flat colours, English and Portuguese, agency-style personal site.">
+<meta name="description" content="Hugo Mendes grows audiences and brands. 10.5 million followers, all organic.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-scene="hero">
+<canvas id="dots" aria-hidden="true"></canvas>
+<header>
+  <a href="#hero">Hugo Mendes</a>
+  <a href="#reels" data-t="navWork">Work</a>
+  <a href="#brands" data-t="navBrands">Brands</a>
+  <a href="#contact" data-t="navContact">Contact</a>
+  <div class="lang" role="group" data-label="langLabel" aria-label="Language">
+    <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+    <button type="button" data-lang="pt" lang="pt-PT" aria-label="Português" aria-pressed="false">PT</button>
+  </div>
+</header>
+<main>
+<section class="hero" id="hero" data-scene="hero">
+  <div class="stage"></div>
+  <div class="foot">
+    <h1 data-t="h1">Hugo Mendes grows audiences. 10.5 million followers so far.</h1>
+    <p data-t="heroNote">Each dot is 5,000 of them. Push them around.</p>
+  </div>
+</section>
+
+<section id="crowd" data-scene="crowd">
+  <div class="lead"><h2 data-t="crowdTitle"></h2><p data-t="crowdText"></p></div>
+  <ul class="blobs">
+    <li style="--d:36"><div class="blob" data-n="1180"></div><p class="num" data-t="nTiktok"></p><p data-t="tiktok"></p></li>
+    <li style="--d:22"><div class="blob" data-n="440"></div><p class="num" data-t="nInstagram"></p><p data-t="instagram"></p></li>
+    <li style="--d:18.8"><div class="blob" data-n="320"></div><p class="num" data-t="nYoutube"></p><p data-t="youtube"></p></li>
+    <li style="--d:13.3"><div class="blob" data-n="160"></div><p class="num" data-t="nFacebook"></p><p data-t="facebook"></p></li>
+  </ul>
+</section>
+
+<section id="reels" data-scene="reels">
+  <div class="lead"><h2 data-t="reelTitle"></h2><p data-t="reelText"></p></div>
+  <div class="strip" tabindex="0" role="region" aria-label="Reels">
+    <figure data-m="reel-1" class="p1"></figure><figure data-m="reel-2" class="p2"></figure><figure data-m="reel-3" class="p3"></figure>
+    <figure data-m="reel-4" class="p5"></figure><figure data-m="reel-5" class="p4"></figure><figure data-m="reel-6"></figure>
+  </div>
+  <div class="arrows"><button type="button" data-go="-1" data-t="prev"></button><button type="button" data-go="1" data-t="next"></button></div>
+  <dl class="stats">
+    <div><dt data-t="s1t"></dt><dd class="num" data-t="s1n"></dd></div>
+    <div><dt data-t="s2t"></dt><dd class="num" data-t="s2n"></dd></div>
+    <div><dt data-t="s3t"></dt><dd class="num" data-t="s3n"></dd></div>
+  </dl>
+</section>
+
+<section id="brands" data-scene="brands">
+  <div class="lead"><h2 data-t="brandTitle"></h2><p data-t="brandText"></p></div>
+  <ul class="names">
+    <li>Coca-Cola</li><li>Pepsi</li><li>Sony Music</li><li>YouTube</li><li>Nubank</li><li>Shein</li><li>Warner Music</li><li>Sprite</li>
+    <li>Snickers</li><li>Globoplay</li><li>Lacta</li><li>Pingo Doce</li><li>Banco Pan</li><li>Americanas</li><li>Sazón</li><li>Stabilo</li><li>China in Box</li>
+  </ul>
+  <div class="trio">
+    <figure data-m="campaign-1" class="p3" style="--r:4/3"></figure><figure data-m="campaign-2" class="p2" style="--r:3/4"></figure><figure data-m="campaign-3" class="p5" style="--r:1"></figure>
+  </div>
+</section>
+
+<section id="rock" data-scene="rock">
+  <div class="case">
+    <div class="copy"><h2 data-t="rockTitle"></h2><p data-t="rockText"></p><p class="fact" data-t="rockFact"></p></div>
+    <div class="stage"></div>
+    <div class="pics"><figure data-m="rock-1" class="p5" style="--r:3/2"></figure><figure data-m="rock-2" class="p3" style="--r:1"></figure></div>
+  </div>
+</section>
+
+<section id="tea" data-scene="tea">
+  <div class="case">
+    <div class="stage"></div>
+    <div class="copy"><h2 data-t="teaTitle"></h2><p data-t="teaText"></p>
+      <ul class="facts"><li data-t="t1"></li><li data-t="t2"></li><li data-t="t3"></li><li data-t="t4"></li></ul></div>
+    <div class="pics three"><figure data-m="tea-1" class="p2" style="--r:3/4"></figure><figure data-m="tea-2" class="p4" style="--r:4/3"></figure><figure data-m="tea-3" class="p3" style="--r:1"></figure></div>
+  </div>
+</section>
+
+<section id="road" data-scene="road">
+  <h2 data-t="roadTitle"></h2>
+  <ol class="road">
+    <li><div class="blob" data-n="350"></div><b data-t="r1p"></b><span data-t="r1t"></span></li>
+    <li><div class="blob" data-n="350"></div><b data-t="r2p"></b><span data-t="r2t"></span></li>
+    <li><div class="blob" data-n="350"></div><b data-t="r3p"></b><span data-t="r3t"></span></li>
+    <li><div class="blob" data-n="350"></div><b data-t="r4p"></b><span data-t="r4t"></span></li>
+    <li><div class="blob" data-n="350"></div><b data-t="r5p"></b><span data-t="r5t"></span></li>
+    <li><div class="blob" data-n="350"></div><b data-t="r6p"></b><span data-t="r6t"></span></li>
+  </ol>
+</section>
+
+<section class="end" id="contact" data-scene="contact">
+  <div class="stage"></div>
+  <div class="lead"><h2 data-t="endTitle"></h2><p data-t="endText"></p></div>
+  <div class="links"><a class="mail" href="mailto:mendeshugo97@gmail.com">mendeshugo97@gmail.com</a><a href="https://www.instagram.com/hugompmendes/">Instagram</a><a href="https://www.tiktok.com/@lariehugo">TikTok</a></div>
+</section>
+</main>
+<script src="translations.js"></script>
+<script src="media.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
