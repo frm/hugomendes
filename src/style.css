@@ -1,5 +1,5 @@
-@font-face{font-family:Anybody;src:url(fonts/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
-@font-face{font-family:Familjen;src:url(fonts/familjen.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Anybody;src:url(/fonts/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:Familjen;src:url(/fonts/familjen.woff2) format("woff2");font-weight:400 700;font-display:swap}
 
 :root{--ox:#3a0714;--guava:#ff8fb1;--cobalt:#2440e8;--mustard:#ffc21a;--taro:#d3c2f2;--milk:#fff8f2;--red:#e2331f;
   --bg:var(--guava);--ink:var(--ox);--pad:clamp(18px,4.5vw,72px)}
@@ -93,14 +93,6 @@ h3{margin:0 0 12px;font:800 clamp(24px,2.2vw,36px)/1.05 Anybody,sans-serif}
 .mail{font-size:clamp(20px,4.6vw,76px);display:inline-block;line-height:1.15}
 .links{display:flex;flex-wrap:wrap;gap:12px 36px;align-items:baseline}
 
-/* placeholders: halftone, like the crowd */
-.ph{--a:var(--red);--b:var(--mustard);position:relative;overflow:hidden;aspect-ratio:var(--r,9/16);background:var(--b);border-radius:4px;color:var(--ox)}
-.ph::before,.ph::after{content:"";position:absolute;inset:-30%;background:radial-gradient(circle,var(--a) 46%,transparent 50%) 0 0/16px 16px;mask:radial-gradient(circle at 36% 40%,#000 0 18%,transparent 46%);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
-.ph::after{--a:var(--c,var(--guava));background-position:8px 8px;mask:radial-gradient(circle at 64% 66%,#000 0 20%,transparent 44%)}
-.ph:hover::before{transform:translate(22%,20%) scale(1.25)}
-.ph:hover::after{transform:translate(-24%,-22%) scale(1.2)}
-.ph span{position:absolute;z-index:1;left:10px;bottom:10px;background:var(--milk);padding:3px 9px;border-radius:3px;font-size:14px;font-weight:600}
-.p1{--b:var(--taro);--a:var(--cobalt)}.p2{--b:var(--cobalt);--a:var(--guava);--c:var(--mustard)}.p3{--b:var(--guava);--a:var(--red);--c:var(--ox)}.p4{--b:var(--ox);--a:var(--guava);--c:var(--taro)}.p5{--b:var(--red);--a:var(--mustard);--c:var(--milk)}
 figure img,figure video{display:block;width:100%;aspect-ratio:var(--r,9/16);object-fit:cover;border-radius:4px}
 
 @media(max-width:760px){

@@ -6,7 +6,11 @@
 <meta name="claude:search" content="Portfolio website for Hugo Mendes, a content creator and growth marketer. A crowd of 2,100 dots, each worth 5,000 followers, rearranges into new pictures as you scroll through his social media growth, brand campaigns, two food businesses and studies. Bold flat colours, English and Portuguese, agency-style personal site.">
 <meta name="description" content="Hugo Mendes grows audiences and brands. 10.5 million followers, all organic.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#ff8fb1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/src/style.css">
+<script type="module" src="/src/main.ts"></script>
 </head>
 <body data-scene="hero">
 <canvas id="dots" aria-hidden="true"></canvas>
@@ -42,8 +46,8 @@
 <section id="reels" data-scene="reels">
   <div class="lead"><h2 data-t="reelTitle"></h2><p data-t="reelText"></p></div>
   <div class="strip" tabindex="0" role="region" aria-label="Reels">
-    <figure data-m="reel-1" class="p1"></figure><figure data-m="reel-2" class="p2"></figure><figure data-m="reel-3" class="p3"></figure>
-    <figure data-m="reel-4" class="p5"></figure><figure data-m="reel-5" class="p4"></figure><figure data-m="reel-6"></figure>
+    <figure data-m="reel-1"></figure><figure data-m="reel-2"></figure><figure data-m="reel-3"></figure>
+    <figure data-m="reel-4"></figure><figure data-m="reel-5"></figure><figure data-m="reel-6"></figure>
   </div>
   <div class="arrows"><button type="button" data-go="-1" data-t="prev"></button><button type="button" data-go="1" data-t="next"></button></div>
   <dl class="stats">
@@ -61,23 +65,23 @@
   </ul>
   <div class="films">
     <article>
-      <video src="media/coca-cola.mp4" poster="media/coca-cola.jpg" controls playsinline preload="none" width="540" height="960" data-label="ccVideo"></video>
+      <video src="/media/coca-cola.mp4" poster="/media/coca-cola.jpg" controls playsinline preload="none" width="540" height="960" data-label="ccVideo"></video>
       <h3 data-t="ccTitle"></h3><p class="views"><b data-t="ccViews"></b> <span data-t="views"></span></p><p data-t="ccText"></p>
     </article>
     <article>
-      <video src="media/nubank.mp4" poster="media/nubank.jpg" controls playsinline preload="none" width="480" height="848" data-label="nuVideo"></video>
+      <video src="/media/nubank.mp4" poster="/media/nubank.jpg" controls playsinline preload="none" width="480" height="848" data-label="nuVideo"></video>
       <h3 data-t="nuTitle"></h3><p class="views"><b data-t="nuViews"></b> <span data-t="views"></span></p><p data-t="nuText"></p>
     </article>
     <article>
-      <video src="media/sprite.mp4" poster="media/sprite.jpg" controls playsinline preload="none" width="540" height="960" data-label="spVideo"></video>
+      <video src="/media/sprite.mp4" poster="/media/sprite.jpg" controls playsinline preload="none" width="540" height="960" data-label="spVideo"></video>
       <h3 data-t="spTitle"></h3><p class="views"><b data-t="spViews"></b> <span data-t="views"></span></p><p data-t="spText"></p>
     </article>
     <article>
-      <video src="media/universal.mp4" poster="media/universal.jpg" controls playsinline preload="none" width="540" height="960" data-label="unVideo"></video>
+      <video src="/media/universal.mp4" poster="/media/universal.jpg" controls playsinline preload="none" width="540" height="960" data-label="unVideo"></video>
       <h3 data-t="unTitle"></h3><p class="views"><b data-t="unViews"></b> <span data-t="views"></span></p><p data-t="unText"></p>
     </article>
     <article>
-      <video src="media/spotify.mp4" poster="media/spotify.jpg" controls playsinline preload="none" width="540" height="960" data-label="sfVideo"></video>
+      <video src="/media/spotify.mp4" poster="/media/spotify.jpg" controls playsinline preload="none" width="540" height="960" data-label="sfVideo"></video>
       <h3 data-t="sfTitle"></h3><p class="views"><b data-t="sfViews"></b> <span data-t="views"></span></p><p data-t="sfText"></p>
     </article>
   </div>
@@ -86,7 +90,7 @@
 <section id="tea" data-scene="tea">
   <div class="case">
     <div class="stage"></div>
-    <div class="copy"><img class="logo" src="media/chalala-logo.webp" alt=""><h2 data-t="teaTitle"></h2><p data-t="teaText"></p>
+    <div class="copy"><img class="logo" src="/media/chalala-logo.webp" alt=""><h2 data-t="teaTitle"></h2><p data-t="teaText"></p>
       <dl class="facts">
         <div><dt data-t="t1t"></dt><dd class="num" data-t="t1n"></dd></div>
         <div><dt data-t="t2t"></dt><dd class="num" data-t="t2n"></dd></div>
@@ -112,8 +116,5 @@
   <div class="links"><a class="mail" href="mailto:mendeshugo97@gmail.com">mendeshugo97@gmail.com</a><a href="https://www.instagram.com/hugompmendes/">Instagram</a></div>
 </section>
 </main>
-<script src="translations.js"></script>
-<script src="media.js"></script>
-<script src="main.js"></script>
 </body>
 </html>
