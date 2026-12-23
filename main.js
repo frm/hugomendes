@@ -10,9 +10,12 @@ function media() {
     f.textContent = '';
     if (src) {
       const video = /\.(mp4|webm)$/i.test(src), el = document.createElement(video ? 'video' : 'img');
-      el.src = src;
-      if (video) Object.assign(el, { muted: true, loop: true, playsInline: true, controls: true, preload: 'metadata' });
+      if (video) {
+        Object.assign(el, { playsInline: true, controls: true, preload: 'none', poster: src.replace(/\.\w+$/, '.jpg') });
+        el.setAttribute('aria-label', `${T.phReel} ${n}`);
+      }
       else { el.alt = T['alt-' + id] || ''; el.loading = 'lazy'; }
+      el.src = src;
       f.append(el);
     } else {
       const p = document.createElement('div'), s = document.createElement('span');
@@ -22,7 +25,8 @@ function media() {
     }
     if (kind === 'reel') {
       const cap = document.createElement('figcaption'), n = document.createElement('b');
-      n.textContent = window.VIEWS[id] || '00M';
+      const v = window.VIEWS[id] || '00M';
+      n.textContent = lang === 'pt' ? v.replace('.', ',').replace('M', ' M') : v;
       cap.append(n, ' ' + T.views); f.append(cap);
     }
   }
@@ -195,7 +199,7 @@ setLang(start === 'pt' ? 'pt' : 'en');
 for (const b of $$('[data-lang]')) b.addEventListener('click', () => setLang(b.dataset.lang, true));
 $$('.names li').forEach((l, i) => { l.addEventListener('pointerenter', () => { hover = i; if (scene === 'brands') aim(); }); });
 $('.names').addEventListener('pointerleave', () => { hover = -1; look(); });
-for (const v of $$('video')) v.addEventListener('play', () => { for (const o of $$('video')) if (o !== v) o.pause(); });
+document.addEventListener('play', e => { for (const o of $$('video')) if (o !== e.target) o.pause(); }, true);
 const strip = $('.strip'), go = n => strip.scrollBy({ left: n * ($('figure', strip).offsetWidth + 20), behavior: still.matches ? 'auto' : 'smooth' });
 for (const b of $$('[data-go]')) b.addEventListener('click', () => go(+b.dataset.go));
 strip.addEventListener('keydown', e => { const n = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (n) { e.preventDefault(); go(n); } });
