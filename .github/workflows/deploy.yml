@@ -12,7 +12,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7 # older versions cannot read SHA-256 repos
       - uses: actions/setup-node@v5
         with:
           node-version: 24
