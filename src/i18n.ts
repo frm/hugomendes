@@ -9,32 +9,32 @@ const has = (key: string): key is Key => key in translations.en;
 
 const number = (value: string) => (lang === 'pt' ? value.replace('.', ',').replace('M', ' M') : value);
 
+// Build each photo or reel once. Changing language only updates its words.
 function fill(figure: HTMLElement) {
   const id = figure.dataset.m as MediaId;
   const src: string = media[id];
-  if (src.endsWith('.mp4')) {
-    const video = document.createElement('video');
-    video.playsInline = video.controls = true;
-    video.preload = 'none';
-    video.poster = src.replace('.mp4', '.jpg');
-    video.src = src;
-    video.setAttribute('aria-label', `${t('reel')} ${id.split('-')[1]}`);
-    figure.replaceChildren(video);
-  } else {
-    const img = document.createElement('img');
+  const isVideo = src.endsWith('.mp4');
+  if (!figure.firstChild) {
+    const el = document.createElement(isVideo ? 'video' : 'img');
+    if (el instanceof HTMLVideoElement) {
+      el.playsInline = el.controls = true;
+      el.preload = 'none';
+      el.poster = src.replace('.mp4', '.jpg');
+    } else el.loading = 'lazy';
+    el.src = src;
+    figure.append(el);
+    if (views[id]) figure.append(document.createElement('figcaption'));
+  }
+  if (isVideo) figure.querySelector('video')!.setAttribute('aria-label', `${t('reel')} ${id.split('-')[1]}`);
+  else {
     const alt = `alt-${id}`;
-    img.alt = has(alt) ? t(alt) : '';
-    img.loading = 'lazy';
-    img.src = src;
-    figure.replaceChildren(img);
+    figure.querySelector('img')!.alt = has(alt) ? t(alt) : '';
   }
   const count = views[id];
   if (count) {
-    const caption = document.createElement('figcaption');
     const strong = document.createElement('b');
     strong.textContent = number(count);
-    caption.append(strong, ` ${t('views')}`);
-    figure.append(caption);
+    figure.querySelector('figcaption')!.replaceChildren(strong, ` ${t('views')}`);
   }
 }
 
